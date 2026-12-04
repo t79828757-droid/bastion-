@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\juggernaut_gravgun\atlas2"
+	$bumpmap "models\neox35725\Updated_astro_juggernautJR\juggernaut_gravgun\atlas2_norm"
+	$phong 1
+	$phongboost 2
+	$phongfresnelranges		"[.1 .5 1]"
+	$phongexponent 15
+	//$envmap "env_cubemap"
+	//$envmaptint "[.5 .5 .5]"
+$color "0.55"
+}

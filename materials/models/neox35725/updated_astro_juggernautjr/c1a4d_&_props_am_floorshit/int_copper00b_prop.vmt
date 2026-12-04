@@ -1,0 +1,16 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" 						"models\neox35725\Updated_astro_juggernautJR\c1a4d_&_props_am_floorshit\int_copper00b"
+	"$bumpmap" 							"models\neox35725\Updated_astro_juggernautJR\c1a4d_&_props_am_floorshit\int_copper00a_n"
+	"$normalmapalphaenvmapmask" 		1
+	$model 1	
+	
+	$phong 								1
+	$phongBoost 						35
+	$phongFresnelRanges 				"[1 0.75 0.25]"
+	$phongAlbedoTint 					1
+	
+	"$surfaceprop" 						"metal"
+	
+	"%keywords" "bms, metal, copper"
+}

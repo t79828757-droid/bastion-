@@ -1,0 +1,10 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\c1a4d_&_props_am_floorshit/c3a2a_w1h_nobolt"
+	"%keywords" "bms, andrea"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[.3 .3 .3]"
+	"$envmapcontrast" 1
+	$color "[0.38 0.38 0.38]"
+}

@@ -1,0 +1,26 @@
+"VertexLitGeneric"
+{
+	$baseTexture "models\neox35725\Updated_astro_juggernautJR\toilet\public_toilet_d"
+	"$bumpmap" 	"models\neox35725\Updated_astro_juggernautJR\toilet\public_toilet_n"
+
+"$phong" "1"
+"$phongboost" "1"
+"$phongexponent" "35"
+"$phongfresnelranges" "[.6 1 2]"
+"$phongtint" "[0.75 0.9 1.15]"
+
+"$envmap" "env_cubemap"
+$envmaptint "[ 0 0 0 ]"
+$envmapcontrast ".7"
+$envmapsaturation ".1"
+$envmapfresnel "1.0"
+	"$normalmapalphaenvmapmask"	"1"
+
+$color "[0.65 0.65 0,65]"
+
+"$rimlight"					"1"
+"$rimlightexponent"			"20"	
+"$rimlightboost"			"0.1"	
+"$rimmask"				"1"
+
+}

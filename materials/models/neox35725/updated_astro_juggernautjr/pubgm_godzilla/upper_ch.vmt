@@ -1,0 +1,28 @@
+CustomHero
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_D"
+	"$normalmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_N"
+
+
+
+	"$maskmap2" 	"models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_CH"
+
+	"$color" "[0 0 0]"
+	"$nocull" "1"
+	"$additive" "1"
+	"$color" 			"[1 1 1]"
+	"$specularexponent"		"20"
+	"$specularscale"		 	"0"
+	"$specularcolor" 			"[1 1 1]"
+	"$rimlightcolor" 			"[1 1 1]"
+
+	"$rimlightscale" 			"0"
+	"$ambientscale"			"0"
+
+	"$envmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\fallout4cube_dithered_grey"
+	"$maskenvbymetalness" "0"
+
+	"$metalnessblendtofull"	"1"
+
+	"$envmapintensity"		"0"
+}

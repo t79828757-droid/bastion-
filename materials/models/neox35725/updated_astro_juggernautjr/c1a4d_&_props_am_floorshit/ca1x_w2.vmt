@@ -1,0 +1,12 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "metal/ca1x_w2"
+	"$bumpmap" "metal/ca1x_w2_ssbump"
+	"$ssbump" "1"
+	"%keywords" "bms, andrea"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[.1 .1 .1]"
+	"$envmapsaturation" 1
+	$color "[0.38 0.38 0.38]"
+}

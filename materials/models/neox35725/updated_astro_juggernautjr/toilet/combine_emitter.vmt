@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models\neox35725\Updated_astro_juggernautJR\toilet\combine_emitter"
+	$surfaceprop Metal
+	
+		
+	$selfillum 1
+	$selfillummask "models\neox35725\Updated_astro_juggernautJR\toilet\combine_emitter_selfilum"
+}

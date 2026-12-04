@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\toilet\Combine_InnerWall001"
+	"$surfaceprop" "metal"
+	//"$nocull" 1
+	//"$envmap" "models\neox35725\Updated_astro_juggernautJR\toilet\envmapcombine"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .25 .25 .25]"
+	"$basealphaenvmapmask" 1
+}

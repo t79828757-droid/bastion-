@@ -1,0 +1,35 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/neox35725/Updated_astro_juggernautJR/astro_helmet/chr_horzinearmor_helmet_elitered_d"
+	$bumpmap "models\neox35725\Updated_astro_juggernautJR\astro_helmet\CHR_HorzineArmor_Helmet_N"
+
+	"$envmap" "env_cubemap"
+	"$envmapFresnel" "1"
+	"$envmaptint" "[ 0 0 0 ]"
+$envmapcontrast ".7"
+$envmapsaturation ".1"
+	"$normalmapalphaenvmapmask"	"1"
+
+	$phong "1"
+	$phongboost "10"
+	$phongfresnelranges "[0.3 0.75 1.00]"
+	$phongalbedotint "0"
+	$phongexponent       60
+
+$color "[0.75 0.75 0.75]"
+
+    $selfillum	         "1"
+    $selfillumtint       "[3 3 3]"
+//    $selfIllumFresnel    "1"
+	$selfillummask	     "models\neox35725\Updated_astro_juggernautJR\astro_helmet/CHR_HorzineArmor_Helmet_M"
+
+       "$lightwarptexture" 	"models\neox35725\Updated_astro_juggernautJR\astro_helmet/Clothes_wrp"
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/exp"
+
+//	$translucent 1
+
+//	"$basemapalphaphongmask" "1"
+
+
+
+}

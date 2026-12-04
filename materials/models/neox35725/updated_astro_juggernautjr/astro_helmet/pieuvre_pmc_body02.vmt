@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/pieuvre_pmc_body02"
+                "$bumpmap"    "models\neox35725\Updated_astro_juggernautJR\astro_helmet/pieuvre_pmc_body02_n"
+	"$phong" "1"
+//	"$phongexponent" "4"
+	"$phongalbedotint" "1"
+	"$phongboost" "1"
+	"$phongfresnelranges"	"[.3 .5 15]"
+        "$lightwarptexture" 	"models\neox35725\Updated_astro_juggernautJR\astro_helmet/Clothes_wrp2"
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/exp"
+	$halflambert 1
+	$nocull 1
+}
+
+

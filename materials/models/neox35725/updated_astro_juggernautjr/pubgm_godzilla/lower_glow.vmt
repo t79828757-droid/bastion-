@@ -1,0 +1,35 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_D"
+	"$bumpmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_N"
+$selfillum 0
+	"$selfillumtint" "[0 0 0]"
+	$alphatest 1
+
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_Exponent"
+	"$phongalbedotint"	"1"
+
+	"$color" "[0 0 0]"
+
+	"$phong" "1"
+	"$phongboost"	"19.986979"
+	$phongexponent "50"
+	"$phongfresnelranges"	"[0.87 0.9 1]"
+
+	"$ambientocclusion"	"0.7"
+
+	"$envmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\fallout4cube_dithered_grey"
+	"$normalmapalphaenvmapmask"		"1"
+	"$envmapfresnel"	"1"
+
+	"$envmaptint"		"[.2 .2 .2]"
+
+	$emissiveBlendEnabled 1
+	$emissiveBlendTexture     "dev/null"
+	$emissiveBlendBaseTexture	"models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\lower_e2"
+	$emissiveBlendTint "[10 0.3 0.2]"
+	$emissiveBlendStrength 1
+	$emissiveBlendScrollVector "[0 0]"
+
+
+}

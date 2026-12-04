@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitSelfIlluminatedTexture
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/manhack_sheet"
+	$bumpmap "models\neox35725\Updated_astro_juggernautJR\astro_helmet\manhack_sheet_normal_v1"
+
+	"$selfillum" 1
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\neox35725\Updated_astro_juggernautJR\astro_helmet"
+	"$envmapcontrast" "1"
+	"$envmapsaturation" "[.7 .7 .7]"
+
+	$phong "1"
+	$phongboost "6"
+	$phongfresnelranges "[0.3 0.75 1.00]"
+	$phongalbedotint "1"
+	$phongexponent       55
+
+	
+	"$envmaptint" "[ .25 .25 .25]"
+}

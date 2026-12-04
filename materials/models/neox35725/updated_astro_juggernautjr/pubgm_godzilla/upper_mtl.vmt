@@ -1,0 +1,27 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_D"
+	"$bumpmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_N"
+
+
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_Exponent"
+	"$phongalbedotint"	"1"
+
+	"$color" "[0 0 0]"
+
+	"$translucent"		"1"
+
+	"$phong" "1"
+	"$phongboost"	"19.986979"
+	$phongexponent "50"
+	"$phongfresnelranges"	"[0.87 0.9 1]"
+
+	"$ambientocclusion"	"0.7"
+
+	$emissiveBlendEnabled 1
+	$emissiveBlendTexture     "dev/null"
+	$emissiveBlendBaseTexture	"models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Upper_E"
+	$emissiveBlendTint "[10 0.3 0.2]"
+	$emissiveBlendStrength 1
+	$emissiveBlendScrollVector "[0 0]"
+}

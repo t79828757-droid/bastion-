@@ -1,0 +1,34 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\astro_toilets\toilet_d/toilet_d_blank_v2"
+	"$bumpmap" "models\neox35725\astro_toilets\toilet_d/toilet_d_normal_RGBA8888xRGB888_v22"
+
+$nocull 1
+
+$color "[0.40 0.40 0.40]"
+
+"$envmap" "env_cubemap"
+$normalmapalphaenvmapmask "1"
+$envmaptint "[0 0 0 ]"
+$envmapcontrast ".7"
+$envmapsaturation ".1"
+$envmapfresnel "1.0"
+
+
+"$phong" "1"
+"$phongboost" "7"
+"$phongexponent" "25"
+    "$phongexponenttexture"         "models\props_am\am_ams_basebody_exponent"
+    "$PhongWarpTexture"                "models\props_am\am_ams_phongwarp"
+        "$phongalbedotint"                 "1"
+"$phongfresnelranges"            "[0.4 0.6 1.6]"
+
+
+"$rimlight"					"1"
+"$rimlightexponent"			"50"	
+"$rimlightboost"			"0.1"	
+"$rimmask"				"1"
+
+
+}
+

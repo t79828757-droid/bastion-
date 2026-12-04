@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\toilet\combinerifle_ammo_astrojuggy"
+	"$surfaceprop"	"default"
+	"$selfillum" 1
+	$selfillumtint "[1.00 0 0]"
+	"$bumpmap" "models\neox35725\Updated_astro_juggernautJR\toilet\combinerifle_ammo_normal"
+	"$phongwarptexture" "models\neox35725\Updated_astro_juggernautJR\toilet\CombineRifle_ammo_warp"
+	"$phong" "1"
+	"$phongboost" "2"
+	"$phongexponent" 8						
+	"$phongfresnelranges"	"[.5 1 2]"
+}

@@ -1,0 +1,20 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_D"
+	"$bumpmap" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_N"
+
+
+
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\pubgm_godzilla\Lower_Exponent"
+	"$phongalbedotint"	"1"
+
+
+	"$translucent"		"1"
+
+	"$phong" "1"
+	"$phongboost"	"19.986979"
+	$phongexponent "50"
+	"$phongfresnelranges"	"[0.87 0.9 1]"
+
+	"$ambientocclusion"	"0.7"
+}

@@ -1,0 +1,21 @@
+
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"models\neox35725\Updated_astro_juggernautJR\c1a4d_&_props_am_floorshit/xen_metal_trim_01a"
+	"$bumpmap" 	"models\neox35725\Updated_astro_juggernautJR\c1a4d_&_props_am_floorshit/xen_metal_trim_01a_normal"
+	"$normalmapalphaenvmapmask" "1"
+	$model 1
+
+	"$surfaceprop" 	"metal"
+
+	"$envmap" 	"env_cubemap"
+	"$envmaptint" 	"[.6 .4 .1]"
+	"$envmapsaturation" "1"
+
+        "$detail" "detail\bm_metal_detail_02"
+	"$detailscale" "6"
+	"$detailblendfactor" "2"
+	"$detailblendmode" "0"
+		
+	"%keywords" 			"bms, Jenn0, xen"
+}

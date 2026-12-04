@@ -1,0 +1,33 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/gas_mask_a_orange"
+	"$bumpmap" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/gas_mask_a_nm"
+
+	"$blendTintByBaseAlpha"	"1"
+
+	"$color" "[0.85 0.85 0.85]"
+
+	"$envmap" "env_cubemap"
+	"$envmapFresnel" "1"
+	"$envmaptint" "[0 0 0]"
+$envmapcontrast ".7"
+$envmapsaturation ".1"
+
+	"$phong" 			"1"
+	"$phongexponent" 		"15"
+	"$phongboost" 			"1"
+	"$phongfresnelranges"	"[.5 1 48]"
+	"$phongalbedotint" 			"[0.8 0.8 0.8]"
+	"$phongalbedotint" 			"1"
+	"$phongalbedoboost" 		"48"
+
+       "$lightwarptexture" 	"models\neox35725\Updated_astro_juggernautJR\astro_helmet/Clothes_wrp"
+	"$phongexponenttexture" "models\neox35725\Updated_astro_juggernautJR\astro_helmet/exp"
+
+//	$translucent 1
+
+	"$basemapalphaphongmask" "1"
+
+
+
+}
